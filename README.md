@@ -30,8 +30,8 @@ I build and operate reliable, automated infrastructure using containers, Kuberne
 ## DevOps projects
 
 ### Cloud and container projects
-- [Final Project](https://github.com/Binitmaharjan-hub/final-project) - Docker Compose deployment with backend, frontend, and PostgreSQL services.
-- [Final Project Helm](https://github.com/Binitmaharjan-hub/final-project-helm) - Helm-based deployment configuration.
+- [Student Management](https://github.com/Binitmaharjan-hub/student-management) - Docker Compose deployment with backend, frontend, and PostgreSQL services.
+- [Student Management Helm](https://github.com/Binitmaharjan-hub/studentmanagement-helm) - Helm-based deployment configuration.
 - [DevOps Project](https://github.com/Binitmaharjan-hub/devoops-project) - Infrastructure and application deployment project.
 - [DevOps Project Helm](https://github.com/Binitmaharjan-hub/devoops-project-helm) - Kubernetes Helm deployment project.
 - [Cloud Deployment Project](https://github.com/Binitmaharjan-hub/project2-cloud) - Cloud deployment practice project.
